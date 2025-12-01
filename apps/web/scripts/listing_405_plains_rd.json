@@ -1,0 +1,98 @@
+{
+  "address": {
+    "full": "405 Plains RD E #25, Burlington, ON L7T 2C9",
+    "street": "405 Plains RD E #25",
+    "city": "Burlington",
+    "province": "ON",
+    "postalCode": "L7T 2C9",
+    "country": "Canada",
+    "neighborhood": "Lasalle",
+    "area": "Halton"
+  },
+  "pricing": {
+    "amount": 799000,
+    "currency": "CAD",
+    "estimatedPayment": 3358,
+    "hoaFees": 575,
+    "taxAmount": 3672,
+    "taxYear": 2025
+  },
+  "property": {
+    "propertyType": "Condo Townhouse",
+    "subType": "Stacked Townhouse",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "halfBathrooms": 0,
+    "squareFootage": 1500,
+    "lotSize": null,
+    "yearBuilt": null,
+    "buildingAge": "6-10"
+  },
+  "listing": {
+    "mlsId": "W12546324",
+    "status": "Active",
+    "listedDate": "2025-11-14",
+    "daysOnMarket": 16,
+    "purchaseType": "For Sale",
+    "virtualTour": "https://my.matterport.com/show/?m=yGddyvjGkR7&mls=1"
+  },
+  "description": "Welcome to this beautifully upgraded end-unit townhome located in the sought-after community of Aldershot. Offering over 1500 square feet of meticulously designed living space, this three-bedroom, two-and-a-half-bathroom residence boasts two parking spots and is fully equipped as a connected smart home with digital keyless entry, an ecobee thermostat, camera, and security system. Inside, the home is bathed in natural light and features elegant, high-end finishes throughout. The heart of the home is the inviting kitchen, which is a chef's dream, featuring sleek new Caesarstone countertops with a striking custom waterfall island, new cabinet doors and hardware, and a brand-new sink and tap. High-end appliances, including an induction range and a stainless hood vent, complete the space. The main living area exudes warmth and modern style, anchored by beautiful engineered hardwood floors and a chic Chicago brick feature wall, creating an ideal setting for entertaining. A convenient two-piece powder room completes this level. The upper floor holds the sleeping quarters, including a spacious primary bedroom featuring a walk-in closet and a lovely three-piece ensuite with glass shower doors and all-new hardware. A charming third bedroom offers sliding glass doors leading to a juliette balcony. This level also includes a four-piece main bathroom with a high-end vanity and practical bedroom-level laundry. The property is crowned by an amazing rooftop terrace, providing the perfect space for outdoor entertaining or simply enjoying the views. The location is unbeatable for commuters, offering easy access to major highways and the GO Station. Enjoy a balanced lifestyle with nearby amenities, including the RBG, shopping, and scenic trails.",
+  "interior": {
+    "features": [
+      "Engineered hardwood floors",
+      "Chicago brick feature wall",
+      "Walk-in closet",
+      "Smart home system",
+      "Digital keyless entry",
+      "Ecobee thermostat",
+      "Security system with camera"
+    ],
+    "rooms": {
+      "kitchen": 1,
+      "laundry": "Laundry Closet"
+    },
+    "cooling": "Central Air",
+    "heating": null,
+    "basement": "None"
+  },
+  "exterior": {
+    "parkingSpaces": 2,
+    "exposure": "South",
+    "balcony": "Juliette",
+    "external_features": [
+      "Rooftop terrace",
+      "End-unit townhome",
+      "Juliette balcony"
+    ]
+  },
+  "parking": {
+    "spaces": 2,
+    "type": "Included",
+    "features": []
+  },
+  "inclusions": [
+    "All Existing ELFs",
+    "Window Coverings",
+    "Kitchen appliances (Fridge, Stove, Built-in Dishwasher & Range Hood)",
+    "Washer & Dryer",
+    "Caesarstone countertops with waterfall island",
+    "New cabinet doors and hardware",
+    "Induction range",
+    "Stainless hood vent"
+  ],
+  "agent": {
+    "name": "Daniel Dyrda",
+    "company": "Royal LePage Real Estate Services Ltd.",
+    "email": "daniel@everyavenue.ca",
+    "phone": "+1(905) 616-8922"
+  },
+  "media": {
+    "photoCount": 46,
+    "hasVirtualTour": true,
+    "virtualTourUrl": "https://my.matterport.com/show/?m=yGddyvjGkR7&mls=1"
+  },
+  "location": {
+    "walkScore": 76,
+    "walkScoreDescription": "Very Walkable"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "address": {
+    "street": "219 Dundas ST E",
+    "unit": "#27",
+    "city": "Hamilton",
+    "province": "ON",
+    "postalCode": "L0R 2C9",
+    "full": "219 Dundas ST E #27, Hamilton, ON L0R 2C9"
+  },
+  "pricing": {
+    "amount": 2750,
+    "currency": "CAD",
+    "type": "monthly_rent"
+  },
+  "property": {
+    "bedrooms": 2,
+    "bathrooms": 3,
+    "bathroomBreakdown": {
+      "full": 2,
+      "half": 1
+    },
+    "squareFootage": 1433,
+    "squareFootageRange": "1400-1599",
+    "propertyType": "Condo Townhouse",
+    "style": "3-Storey"
+  },
+  "listing": {
+    "status": "Active",
+    "purchaseType": "For Rent",
+    "mlsId": "X12586640",
+    "dateListed": "2025-11-28",
+    "subdivision": "Waterdown",
+    "development": "The Tannery"
+  },
+  "description": "Nestled in the vibrant heart of Waterdown at 'The Tannery,' this 1433 sqft, 2-bedroom, 2.5-bathroom modern townhome offers a true urban oasis. This quiet unit, set back from the road and in excellent condition with fresh paint and carpet, provides a practical main-floor foyer with a double closet and interior garage access. Ascend to the sunlit second level, where an open-concept living and dining area shines with bright windows and features french doors that open to a private balcony. This space flows seamlessly into the modern kitchen, which is well-appointed with a peninsula island, extended cabinets, and stainless steel appliances. The third level features the primary bedroom, which offers his & her closets and a private 4-piece ensuite. Completing this floor are a second bedroom, an additional 4-piece main bathroom, and the ultimate convenience of an upper-level laundry closet. This prime location blends upscale amenities with a charming small-town ambiance, placing you steps from local dining, shops, parks, the library, and Waterdown's numerous bike and walking trails, while still offering easy access for commuters to the 407, 403, QEW, and the Aldershot GO Station.",
+  "interior": {
+    "cooling": "Central Air",
+    "kitchens": 1,
+    "laundry": "Ensuite",
+    "laundryLocation": "Upper level",
+    "basement": "None",
+    "features": [
+      "Fresh paint",
+      "Fresh carpet",
+      "Double closet in foyer",
+      "Interior garage access",
+      "Open-concept living and dining",
+      "Peninsula island in kitchen",
+      "Extended cabinets",
+      "His & her closets in primary bedroom",
+      "Upper-level laundry closet"
+    ]
+  },
+  "parking": {
+    "garageSpaces": 1,
+    "totalSpaces": 2,
+    "type": "Attached"
+  },
+  "exterior": {
+    "balcony": "Open",
+    "balconyLocation": "Private balcony on second level",
+    "exposure": "North"
+  },
+  "inclusions": [
+    "All existing ELFs",
+    "Fridge",
+    "Stove",
+    "Built-in Dishwasher",
+    "Built-in Microwave",
+    "Washer",
+    "Dryer"
+  ],
+  "agent": {
+    "name": "Christian Rajic",
+    "company": "Royal LePage",
+    "email": "christian@everyavenue.ca",
+    "phone": "+1(905) 466-2309"
+  },
+  "listedBy": "ROYAL LEPAGE REAL ESTATE SERVICES LTD."
+}

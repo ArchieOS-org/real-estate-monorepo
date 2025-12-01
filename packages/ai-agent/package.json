@@ -1,0 +1,14 @@
+{
+  "name": "@monorepo/ai-agent",
+  "version": "1.0.0",
+  "description": "AI coding agent using Aider",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start-aider.sh",
+    "aider": "aider"
+  },
+  "keywords": ["ai", "coding", "agent", "aider"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

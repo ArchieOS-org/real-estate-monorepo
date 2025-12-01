@@ -1,0 +1,20 @@
+{
+  "name": "real-estate-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@11.6.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "ai-agent": "cd packages/ai-agent && npm start"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
