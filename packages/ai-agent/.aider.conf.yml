@@ -1,0 +1,49 @@
+# Aider Configuration
+# Model: Use Claude Sonnet 3.5 via Anthropic API
+model: anthropic/claude-sonnet-3.5-2024-10-22
+
+# Edit format
+edit-format: diff
+
+# Auto-commit changes
+auto-commits: true
+auto-lint: true
+
+# Git attribution
+attribute-author: false
+attribute-committer: false
+attribute-commit-message-author: false
+
+# UI preferences
+dark-mode: true
+show-diffs: true
+
+# Git settings
+git: true
+gitignore: true
+
+# File watching - automatically reload on file changes
+watch-files: true
+
+# Voice settings (optional)
+voice-language: en
+
+# Code context - include these file patterns
+include: 
+  - "**/*.{ts,tsx,js,jsx,css,scss,json}"
+  - "**/*.md"
+  - "AIDER_CONTEXT.md"  # Explicitly include context file
+  - "LISTING_IMPORT.md"  # MCP-based listing import documentation
+
+# Exclude patterns
+exclude:
+  - "node_modules/**"
+  - ".next/**"
+  - ".turbo/**"
+  - "dist/**"
+  - "build/**"
+
+# MCP Integration
+# Supabase MCP tools are available for direct database operations
+# Use mcp_supabase_execute_sql for inserting listings (bypasses RLS automatically)
+# See AIDER_CONTEXT.md and LISTING_IMPORT.md for examples
