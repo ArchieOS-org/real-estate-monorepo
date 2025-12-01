@@ -38,6 +38,8 @@ Thumbs.db
 # Aider
 .aider.chat.history.md
 .aider.chat.summary.md
+.aider.input.history
+.aider-desk/
 
 # Python (for aider)
 __pycache__/
@@ -48,4 +50,7 @@ __pycache__/
 venv/
 env/
 
-.aider*
+# Aider config files (allow .aider.conf.yml but ignore other .aider* files)
+.aider.tags.cache.*/
+.aider.chat.*
+.aider.input.*
